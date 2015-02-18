@@ -1,1 +1,1 @@
-Esta es la página principal del proyecto de Arquitectura del Software del grupo 1B.
+Grupo 1B, Arquitectura del Software, Universidad de Oviedo.
