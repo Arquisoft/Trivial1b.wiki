@@ -1,0 +1,1 @@
+La arquitectura del proyecto se desarrollara siguiendo la metodología ADD (Atribute Driven Design)
