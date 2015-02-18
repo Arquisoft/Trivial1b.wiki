@@ -1,0 +1,1 @@
+Esta es la página principal del proyecto de Arquitectura del Software del grupo 1B.
