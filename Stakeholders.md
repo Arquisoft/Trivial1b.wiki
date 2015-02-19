@@ -26,7 +26,7 @@ Objetivos:
 
 ### Usuarios de la apliación.
 
-Son los operarios encargados de poner en un funcionamiento las partes del sistema una vez en tiempo de explotación.
+Son los personas que usarán la aplicación, una vez que este en tiempo de explotación.
 
 Objetivos:
 
