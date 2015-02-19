@@ -6,7 +6,7 @@ Aquí se identificarán los interesados en el producto.
 
 ### Responsables de NoGame
 
->Descripción de los responsables e NoGame.
+>Descripción de los responsables de NoGame.
 
 >Objetivos
 
