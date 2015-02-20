@@ -1,0 +1,1 @@
+En función del estudio realizado anteriormente se identifica la siguiente lista de atributos de calidad, en la que aparecen nuevos atributos influenciados por ...<Stakeholder>... :
