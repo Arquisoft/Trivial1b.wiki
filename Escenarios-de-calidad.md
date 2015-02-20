@@ -27,7 +27,7 @@
 	    	<TD>Data loader</TD>
                 <TD>Explotación</TD>
                 <TD>Tiempo efectivo de procesado</TD>
-                <TD>Tiempo efectivo > 98%</TD>
+                <TD>Tiempo efectivo \> 98%</TD>
 	</TR>
 	<TR>
 		<TD>2</TD>
