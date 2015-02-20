@@ -1,8 +1,8 @@
 Página principal del proyecto de arquitectura del software del grupo 1B. 
 
-###Documentación
+#Documentación
 
-#Índice
+##Índice
 
 1. [Planteamiento del problema](https://github.com/Arquisoft/Trivial1b/wiki/Planteamiento-del-problema)
 2. [Metodología usada](https://github.com/Arquisoft/Trivial1b/wiki/Metodolog%C3%ADa)
