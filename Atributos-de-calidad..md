@@ -1,22 +1,22 @@
 En esta primera etapa los atributos de calidad exigidos por las características del proyecto son los descritos en este documento.
+A continuación se describen los atributos de calidad identificados hasta el momento.
 
-### Disponibilidad
-(?) El sistema debe estar disponible 24/7 debido a que se puede automatizar el inicio del mismo.
-###  Modificabilidad
+######  Disponibilidad
+* El sistema debe estar disponible 24/7 para procesar y almacenar datos.
 
-Ciertas partes del sistema deben ser modificables.
-* El sistema que analiza y transforma el formato de ficheros de entrada, debido a que en un futuro puede ser necesario ampliarlo para que acepte otros formatos.
+#####  Modificabilidad
+* Facilidad para modificar, sustituir e intercambiar el sistema de parseado de ficheros, debido a la posibilidad de permitir varios formatos en un futuro.
+* Facilidad para modificar, sustituir e intercambiar el sistema de que lleva a cabo la comunicación con la base de datos, debido a la posibilidad de que la empresa decida usar un sistema diferente.
+* Escalabilidad del sistema, pues en etapas posteriores el sistema será ampliado.
 
-* El sistema de comunicación con la base de datos, para que la base de datos pueda ser cambiada en caso de que la empresa quiera usar otra distinta.
+##### Rendimiento
+* N/A En este sistema el rendimiento no es una prioridad.
 
-### Rendimiento
-* El rendimiento no es una prioridad en el sistema
+##### Seguridad
+* N/A ...
 
-### Seguridad
--
-### Testabilidad
+##### Testabilidad
+* Facilidad para probar la fiabilidad del sistema, en especial en el sistema de conversión de preguntas.
 
-Debemos aportar facilidades para probar la fiabilidad del sistema, mediante alguna herramienta para comprobar los estados intermedios de la conversión y facilitar la depuración del proceso de carga de preguntas.
-
-### Usabilidad
-* Es necesario facilitar el uso de la herramienta ofreciendo un conjunto de opciones de entrada, (nombre fichero entrada y salidad, formato de entrada y salida).
+##### Usabilidad
+* Facilidad para que el sistema pueda ser usado y depurado por el usuario.
