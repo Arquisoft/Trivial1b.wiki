@@ -1,8 +1,8 @@
 Aquí se identificarán los interesados en el producto.
 
 * Responsables de NoGame.
-* Desarrolladores del proyecto.
-* Operarios que usarán la aplicación.
+* Desarrolladores del proyecto (Desarrolladores).
+* Operarios que pondrán la aplicación en marcha (Operarios).
 
 ### Responsables de NoGame
 
@@ -10,10 +10,9 @@ Son los encargados de la empresa NoGame, en la toma de decisiones sobre las cara
 
 Objetivos:
 
-* No requiere que las aplicaciones sean muy eficientes ni que el proceso de conversión se realice
-de forma interactiva
-* Crecimiento de la aplicación, en cuanto a la posibilidad de crear más juegos similares a la aplicación inicial.
-* Procesar las preguntas en diferentes formatos, además del incial GIFT
+* Tiempo y coste del desarrollo reducido.
+* Facilidad de uso por sus operarios.
+* Permitir la reutilización de esta parte del sistema en otros proyectos (otros juegos).
 
 ### Desarrolladores del proyecto.
 
@@ -21,8 +20,11 @@ Son los desarrolladores que llevarán a cabo la tarea de implementación del pro
 
 Objetivos:
 
-* Búsqueda de una solución que no requiera interfaz interactivo pero que permita varias opciones de entrada.
-* Posibilidad de observar los resultados intermedios de la conversión para chequear que no hay errores.
+*Baja intensidad tecnológica en el proyecto, con el fin de obtener un proceso de
+desarrollo controlado y predecible.
+*Proyecto rentable, esto es, que permita ser desarrollado por el precio establecido con
+un grado de rentabilidad que haga atractivo el desarrollo.
+
 
 ### Usuarios de la apliación.
 
@@ -30,4 +32,5 @@ Son los personas que usarán la aplicación, una vez que este en tiempo de explo
 
 Objetivos:
 
-* Facilidad de uso
+* Facilidad de uso para ejecutar los sistemas y modificar las opciones requeridas.
+* Facilidad de corregir errores.
