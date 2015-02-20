@@ -1,1 +1,13 @@
-Esta es la página principal del proyecto de arquitectura del software del grupo 1B
+Página principal del proyecto de arquitectura del software del grupo 1B. 
+
+###Documentación
+
+#Índice
+
+1. [Planteamiento del problema](https://github.com/Arquisoft/Trivial1b/wiki/Planteamiento-del-problema)
+2. [Metodología usada](https://github.com/Arquisoft/Trivial1b/wiki/Metodolog%C3%ADa)
+3. [Identificación de los Stakeholders](https://github.com/Arquisoft/Trivial1b/wiki/Stakeholders)
+4. [Identificación inicial de los atributos de calidad](https://github.com/Arquisoft/Trivial1b/wiki/Atributos-de-calidad.)
+5. [Lista actualizada de los Stakeholders](https://github.com/Arquisoft/Trivial1b/wiki/Lista-actualizada-de-los-Stakeholders)
+6. [Lista de atributos de calidad](https://github.com/Arquisoft/Trivial1b/wiki/Lista-de-atributos-de-calidad)
+7. [Escenarios de calidad](https://github.com/Arquisoft/Trivial1b/wiki/Escenarios-de-calidad)
