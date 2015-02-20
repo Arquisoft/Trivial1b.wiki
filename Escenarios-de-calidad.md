@@ -17,7 +17,7 @@
 	</TR>
 	<TR>
 		<TD>1</TD>
-	    	<TD>Proceso de datos en gestor de base de datos preguntas</TD>
+	    	<TD>Interna <br> Gestor de base de daos</TD>
 	    	<TD>Proceso de datos</TD>
                 <TD>Data loader</TD>
                 <TD>Explotación</TD>
@@ -26,7 +26,7 @@
 	</TR>
 	<TR>
 		<TD>2</TD>
-	    	<TD>Proceso de datos en lector de los bancos</TD>
+	    	<TD>Externa <br>Lector de banco de preguntas</TD>
                 <TD>Actualización de datos</TD>
 	    	<TD>Leader questions</TD>
                 <TD>Explotación</TD>
@@ -52,8 +52,8 @@
 	</TR>
 	<TR>
 		<TD>3</TD>
-	    	<TD>Formato de preguntas en el banco de datos</TD>
-	    	<TD>Unidades de proceso</TD>
+	    	<TD>Responsables de NoGame <br>Nuevo formato de preguntas en el banco</TD>
+	    	<TD>Unidades de proceso <br> Agregar capacidad de proceso de formatos</TD>
                 <TD>Leader questions</TD>
                 <TD>Explotación</TD>
                 <TD>Numero de paquetes con nuevo formato de preguntas</TD>
@@ -61,7 +61,7 @@
 	</TR>
 	<TR>
 		<TD>4</TD>
-	    	<TD>Sistema gestor de base de datos </TD>
+	    	<TD>Desarrolladores del proyecto <br> Sistema gestor de base de datos </TD>
                 <TD>Cambio de versión en SGBD</TD>
 	    	<TD>Data Loader</TD>
                 <TD>Explotación</TD>
@@ -73,6 +73,7 @@
 ###Escenarios de rendimiento
 
 <P align="justify">Representan las solicitudes, peticiones de los usuarios al sistema. </P>
+
 <TABLE ALIGN="CENTER">
 	<TR>
 		<TH>Escenario</TH>
@@ -86,20 +87,118 @@
 	</TR>
 	<TR>
 		<TD>5</TD>
-	    	<TD>Paquetes de preguntas durante una partida del juego</TD>
-	    	<TD>Rendimiento: número de paquetes procesados</TD>
+	    	<TD>Externa <br> Usuarios</TD>
+	    	<TD>Número de paquetes procesados</TD>
                 <TD>Data Loader</TD>
                 <TD>Explotación</TD>
-                <TD>6 paquetes de preguntas, máximo procesados en una partida</TD>
+                <TD>Cambio de parámetros en selección de preguntas de los paquetes</TD>
                 <TD>Efectividad de carga del 100%</TD>
 	</TR>
 	<TR>
 		<TD>6</TD>
-	    	<TD>Nueva partida</TD>
+	    	<TD>Externa <br> Usuario</TD>
                 <TD>Inicio del juego</TD>
 	    	<TD>Data Loader,  Leader Questions,<br> presentation Trivial y logical  Trivial </TD>
                 <TD>Explotación</TD>
-                <TD>Configuración de la partida, carga de datos <br> y algoritmos del juego</TD>
+                <TD>Configuración de la interfaz de presentación <br> y algoritmos del juego</TD>
                 <TD>Solicitudes aceptadas > 97%</TD>
 	</TR>
 </TABLE>
+
+### Escenarios de seguridad
+
+Referentes a la confidencialidad, integridad, y auditoria.
+
+<TABLE ALIGN="CENTER">
+	<TR>
+		<TH>Escenario</TH>
+		<TH>Fuente de estimulo</TH>
+		<TH>Estimulo</TH>
+                <TH>Artefacto</TH>
+                <TH>Entorno</TH>
+                <TH>Respuesta</TH>
+                <TH>Medida de respuesta</TH>
+
+	</TR>
+	<TR>
+		<TD>7</TD>
+	    	<TD>Operaciones clave</TD>
+	    	<TD>Operaciones de comunicación de datos,<br> interacción con la app</TD>
+                <TD>Trivial logical</TD>
+                <TD>Explotación</TD>
+                <TD>Envío de datos a log</TD>
+                <TD>Envía un resumen de las partidas</TD>
+	</TR>
+	
+</TABLE>
+
+###Escenarios de testeabilidad 
+
+Test y pruebas del correcto funcionamiento de la app.
+
+<TABLE ALIGN="CENTER">
+	<TR>
+		<TH>Escenario</TH>
+		<TH>Fuente de estimulo</TH>
+		<TH>Estimulo</TH>
+                <TH>Artefacto</TH>
+                <TH>Entorno</TH>
+                <TH>Respuesta</TH>
+                <TH>Medida de respuesta</TH>
+
+	</TR>
+	<TR>
+		<TD>8</TD>
+	    	<TD>Desarrolladores del proyecto</TD>
+	    	<TD>Análisis carga de paquetes de preguntas</TD>
+                <TD>Leader questions</TD>
+                <TD>Desarrollo</TD>
+                <TD>Éxito en la carga de los paquetes solicitados o fracaso si no</TD>
+                <TD>Carga con éxito en 95% de las peticiones</TD>
+	</TR>
+        <TR>
+		<TD>9</TD>
+	    	<TD>Desarrolladores del proyecto</TD>
+	    	<TD>Registro en la base de datos de los paquetes de preguntas</TD>
+                <TD>Data loader</TD>
+                <TD>Desarrollo</TD>
+                <TD>Éxito en registro si se cumple las propiedades ACID en la base de datos creada</TD>
+                <TD>Probabilidad de efectividad del 92%</TD>
+	</TR>
+        <TR>
+		<TD>10</TD>
+	    	<TD>Desarrolladores del proyecto y Usuario</TD>
+	    	<TD>Control de la puntuación, aciertos, fallos y tiempo de juego</TD>
+                <TD>Trivial logical</TD>
+                <TD>Desarrollo y Explotación</TD>
+                <TD>Éxito si calcula correctamente las estadísticas del usuario</TD>
+                <TD>Probabilidad de efectividad del 97%</TD>
+	</TR>
+	
+</TABLE>
+
+###Escenarios de usabilidad
+
+<TABLE ALIGN="CENTER">
+	<TR>
+		<TH>Escenario</TH>
+		<TH>Fuente de estimulo</TH>
+		<TH>Estimulo</TH>
+                <TH>Artefacto</TH>
+                <TH>Entorno</TH>
+                <TH>Respuesta</TH>
+                <TH>Medida de respuesta</TH>
+
+	</TR>
+	<TR>
+		<TD>11</TD>
+	    	<TD>Usuarios</TD>
+	    	<TD>Operaciones de comunicaciones, interacción</TD>
+                <TD>Trivial presentation </TD>
+                <TD>Explotación</TD>
+                <TD>Letras de la presentación tamaño 14 para el grado normal,<br> de tamaño 11 grado pequeño y            <br> tamaño 18 grado grande</TD>
+                <TD>Atención al 65% de los usuarios en general, <br> por restricciones visuales</TD>
+	</TR>
+	
+</TABLE>
+
