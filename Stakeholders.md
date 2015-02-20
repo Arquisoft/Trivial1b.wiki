@@ -20,9 +20,9 @@ Son los desarrolladores que llevarán a cabo la tarea de implementación del pro
 
 Objetivos:
 
-*Baja intensidad tecnológica en el proyecto, con el fin de obtener un proceso de
+* Baja intensidad tecnológica en el proyecto, con el fin de obtener un proceso de
 desarrollo controlado y predecible.
-*Proyecto rentable, esto es, que permita ser desarrollado por el precio establecido con
+* Proyecto rentable, esto es, que permita ser desarrollado por el precio establecido con
 un grado de rentabilidad que haga atractivo el desarrollo.
 
 
