@@ -24,7 +24,8 @@
 	<TR>
 		<TD>1</TD>
 	    	<TD>Proceso de datos en gestor de base de datos preguntas</TD>
-	    	<TD>Data loader</TD>
+	    	<TD>Proceso de datos</TD>
+                <TD>Data loader</TD>
                 <TD>Explotación</TD>
                 <TD>Tiempo efectivo de procesado</TD>
                 <TD>Tiempo efectivo \> 98%</TD>
@@ -32,6 +33,7 @@
 	<TR>
 		<TD>2</TD>
 	    	<TD>Proceso de datos en lector de los bancos</TD>
+                <TD>Actualización de datos</TD>
 	    	<TD>Leader questions</TD>
                 <TD>Explotación</TD>
                 <TD>Tiempo efectivo de procesado</TD>
