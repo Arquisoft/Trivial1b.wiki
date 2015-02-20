@@ -1,0 +1,1 @@
+A continuación se muestra una tabla con las relaciones existentes entre cada atributo de calidad y los diferentes stakeholder del proyecto actual:  
