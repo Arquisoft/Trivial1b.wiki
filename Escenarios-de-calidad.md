@@ -17,7 +17,7 @@
 	</TR>
 	<TR>
 		<TD>1</TD>
-	    	<TD>Interna <br> Gestor de base de daos</TD>
+	    	<TD>Interna <br> Gestor de base de datos</TD>
 	    	<TD>Proceso de datos</TD>
                 <TD>Data loader</TD>
                 <TD>Explotación</TD>
