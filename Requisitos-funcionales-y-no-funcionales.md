@@ -25,4 +25,4 @@ La misma máquina deberá de ser capaz tanto de lanzar dos programas iguales com
 La aplicación ha de ser intuitiva al uso y las tareas deben de estar correctamente explicadas, siendo fácil de utilizar a simple vista.
 
 ####Cambio de preguntas
-La aplicación debe permitir que se puedan añadir más adelante otras categorías o establacer subcategorías para las categorías existentes.
+La aplicación debe permitir que se puedan añadir más adelante otras categorías o establecer subcategorías para las categorías existentes.
