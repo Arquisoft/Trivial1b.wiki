@@ -4,22 +4,22 @@
 
 <P align="justify" En esta primera etapa los atributos de calidad exigidos por las características del proyecto son los descritos en este documento. A continuación se describen los atributos de calidad identificados hasta el momento.</P>
 
-Disponibilidad
-•	El sistema debe estar disponible 24/7 para procesar y almacenar datos.
+### Disponibilidad
+* El sistema debe estar disponible 24/7 para procesar y almacenar datos.
 
-Modificabilidad
-•	Facilidad para que el sistema use nuevos formatos de ficheros.
-•	Facilidad para que el sistema use diferentes tipos de bases de datos 
-•	Escalabilidad del sistema, pues en etapas posteriores el sistema será ampliado.
+### Modificabilidad
+* Facilidad para que el sistema use nuevos formatos de ficheros.
+* Facilidad para que el sistema use diferentes tipos de bases de datos 
+* Escalabilidad del sistema, pues en etapas posteriores el sistema será ampliado.
 
-Rendimiento
-•	N/A En este sistema el rendimiento no es una prioridad.
+### Rendimiento
+* N/A En este sistema el rendimiento no es una prioridad.
 
-Seguridad
-•	Evitar la pérdida de preguntas ante un problema con la base de datos.
+### Seguridad
+* Evitar la pérdida de preguntas ante un problema con la base de datos.
 
-Testabilidad
-•	Facilidad para probar el correcto procesado de las preguntas.
+### Testabilidad
+* Facilidad para probar el correcto procesado de las preguntas.
 
-Usabilidad
-•	Posibilidad de configurar los ficheros y formatos.
+### Usabilidad
+* Posibilidad de configurar los ficheros y formatos.
