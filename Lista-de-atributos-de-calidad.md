@@ -1,4 +1,4 @@
-<pre>**Código	Descripción	                                 Tipo de Atributo**
+<pre>**Código	Descripción	                                                   Tipo de Atributo**
 
 AT001	El sistema debe estar disponible 24/7 para procesar y almacenar datos.	           Disponibilidad
 AT002	Facilidad para que el sistema use nuevos formatos de ficheros.	                   Modificabilidad
