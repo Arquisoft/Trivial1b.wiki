@@ -23,3 +23,6 @@
 
 ### Usabilidad
 * Posibilidad de configurar los ficheros y formatos.
+
+### Depurabilidad
+* Posibilidad de depurar el sistema, a través de test que comprueben casos de buen funcionamiento y posibles agujeros de funcionamiento en el sistema.
