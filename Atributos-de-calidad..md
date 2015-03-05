@@ -1,7 +1,7 @@
 En esta primera etapa los atributos de calidad exigidos por las características del proyecto son los descritos en este documento.
 A continuación se describen los atributos de calidad identificados hasta el momento.
 
-######  Disponibilidad
+#####  Disponibilidad
 * El sistema debe estar disponible 24/7 para procesar y almacenar datos.
 
 #####  Modificabilidad
@@ -20,3 +20,6 @@ A continuación se describen los atributos de calidad identificados hasta el mom
 
 ##### Usabilidad
 * Facilidad para que el sistema pueda ser usado y depurado por el usuario.
+
+### Depurabilidad
+* Posibilidad de depurar el sistema, a través de test que comprueben casos de buen funcionamiento y posibles agujeros de funcionamiento en el sistema.
