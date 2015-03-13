@@ -10,4 +10,10 @@ Página principal del proyecto de arquitectura del software del grupo 1B.
 4. [Identificación inicial de los atributos de calidad](https://github.com/Arquisoft/Trivial1b/wiki/Atributos-de-calidad.)
 5. [Lista actualizada de los Stakeholders](https://github.com/Arquisoft/Trivial1b/wiki/Lista-actualizada-de-los-Stakeholders)
 6. [Lista de atributos de calidad](https://github.com/Arquisoft/Trivial1b/wiki/Lista-de-atributos-de-calidad)
-7. [Escenarios de calidad](https://github.com/Arquisoft/Trivial1b/wiki/Escenarios-de-calidad)
+7. [Escenarios de calidad](https://github.com/Arquisoft/Trivial1b/wiki/Escenarios-de-calidad).
+
+Actas de reuniones: 
+* [12 de febrero](https://github.com/Arquisoft/Trivial1b/wiki/Acta-12-02-2015)
+* [19 de febrero](https://github.com/Arquisoft/Trivial1b/wiki/Acta-19-02-2015)
+* [26 de febrero](https://github.com/Arquisoft/Trivial1b/wiki/Acta-26-02-2015)
+* [05 de marzo](https://github.com/Arquisoft/Trivial1b/wiki/Acta-05-03-2015)
