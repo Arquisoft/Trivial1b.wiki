@@ -2,7 +2,7 @@ En esta primera etapa los atributos de calidad exigidos por las características
 A continuación se describen los atributos de calidad identificados hasta el momento.
 
 #####  Disponibilidad
-* El sistema debe estar disponible 24/7 para procesar y almacenar datos.
+* El sistema debe estar disponible en 24/7 para procesar y almacenar datos.
 
 #####  Modificabilidad
 * Facilidad para modificar, sustituir e intercambiar el sistema de parseado de ficheros, debido a la posibilidad de permitir varios formatos en un futuro.
