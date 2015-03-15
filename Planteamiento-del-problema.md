@@ -26,10 +26,6 @@ Esta parte del sistema recogerá las preguntas en el formato JSON y las almacena
 * La empresa considera usar MongoDB, pero no de forma definitiva
 * Los datos de entrada serán en principio en GIFT y ampliables a QTI y XML
 
-### Metodología
-
- Se usará la metodología ADD
-
 # En construcción
 ***
 
