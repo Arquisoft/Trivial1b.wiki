@@ -1,4 +1,4 @@
-Aquí se identificarán los interesados en el producto.
+Aquí se identificarán los interesados en el producto, para la determinar sus objetivos se ha usado la metodología de diseño por interacción. Son los siguientes:
 
 * Responsables de NoGame.
 * Desarrolladores del proyecto (Desarrolladores).
