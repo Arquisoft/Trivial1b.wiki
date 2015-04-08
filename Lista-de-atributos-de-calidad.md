@@ -1,10 +1,38 @@
-<pre>**Código	Descripción	                                                         Tipo de Atributo**
-
-AT001	El sistema debe estar disponible 24/7 para procesar y almacenar datos.	           Disponibilidad
-AT002	Facilidad para que el sistema use nuevos formatos de ficheros.	                   Modificabilidad
-AT003	Facilidad para que el sistema use diferentes tipos de bases de datos	           Modificabilidad
-AT004	Escalabilidad del sistema, pues en etapas posteriores será ampliado.	            Modificabilidad
-AT005	Facilidad para probar el correcto procesado de las preguntas.	                   Testabilidad
-AT006	Posibilidad de configurar los ficheros y formatos.	                               Usabilidad
-AT007	Posibilidad de depurar el sistema.	                                               Depurabilidad
-AT008	Evitar la pérdida de preguntas ante un problema con la base de datos.	            Seguridad</pre>
+``<pre>**Código	Descripción	                                                         Tipo de Atributo**
+<table style="width:100%">
+  <tr>
+    <th>Código</th>
+    <th>Descripción</th>
+    <th>Tipo de Atributo</th>
+  </tr>
+  <tr>
+    <td>AT001</td>
+    <td>Número de jugadores</td> 
+    <td>Usabilidad</td>
+  </tr>
+  <tr>
+    <td>AT002</td>
+    <td>Disponibilidad 24/7</td> 
+    <td>Disponibilidad</td>
+  </tr>
+  <tr>
+    <td>AT003</td>
+    <td>Estadísticas de cada jugador</td> 
+    <td>Usabilidad</td>
+  </tr>
+   <tr>
+    <td>AT004</td>
+    <td>Cambio de plataforma</td> 
+    <td>Adaptabilidad</td>
+  </tr>
+  <tr>
+    <td>AT005</td>
+    <td>Desacoplamiento de la vista negocio</td> 
+    <td>Modificabilidad</td>
+  </tr>
+  <tr>
+    <td>AT006</td>
+    <td>Usuario puede modificar aspecto</td> 
+    <td>Usabilidad</td>
+  </tr>
+</table>
