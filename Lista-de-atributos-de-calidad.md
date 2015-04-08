@@ -1,5 +1,5 @@
 ``<pre>**Código	Descripción	                                                         Tipo de Atributo**
-<table style="width:100%">
+<table>
   <tr>
     <th>Código</th>
     <th>Descripción</th>
