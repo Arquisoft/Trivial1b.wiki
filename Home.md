@@ -22,3 +22,4 @@ Actas de reuniones:
 * [26 de marzo](https://github.com/Arquisoft/Trivial1b/wiki/Acta--26-03-2015)
 * [9 de abril](https://github.com/Arquisoft/Trivial1b/wiki/Acta-09-04-2015)
 * [16 de abril](https://github.com/Arquisoft/Trivial1b/wiki/Acta-16-04-2015)
+* [23 de abril](https://github.com/Arquisoft/Trivial1b/wiki/Acta-23-04-2015)
